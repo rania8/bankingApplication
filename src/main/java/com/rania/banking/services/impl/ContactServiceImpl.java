@@ -1,9 +1,9 @@
-package com.rania.banking.service.impl;
+package com.rania.banking.services.impl;
 
 import com.rania.banking.dto.ContactDto;
 import com.rania.banking.models.Contact;
 import com.rania.banking.repositories.ContactRepository;
-import com.rania.banking.service.ContactService;
+import com.rania.banking.services.ContactService;
 import com.rania.banking.validators.ObjectsValidator;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;

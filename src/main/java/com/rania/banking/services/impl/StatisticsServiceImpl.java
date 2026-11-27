@@ -1,9 +1,9 @@
-package com.rania.banking.service.impl;
+package com.rania.banking.services.impl;
 
 import com.rania.banking.dto.TransactionSumDetails;
 import com.rania.banking.models.TransactionType;
 import com.rania.banking.repositories.TransactionRepository;
-import com.rania.banking.service.StatisticsService;
+import com.rania.banking.services.StatisticsService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import java.math.BigDecimal;

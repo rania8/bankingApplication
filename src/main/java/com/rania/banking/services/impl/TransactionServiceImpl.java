@@ -1,10 +1,10 @@
-package com.rania.banking.service.impl;
+package com.rania.banking.services.impl;
 
 import com.rania.banking.dto.TransactionDto;
 import com.rania.banking.models.Transaction;
 import com.rania.banking.models.TransactionType;
 import com.rania.banking.repositories.TransactionRepository;
-import com.rania.banking.service.TransactionService;
+import com.rania.banking.services.TransactionService;
 import com.rania.banking.validators.ObjectsValidator;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;

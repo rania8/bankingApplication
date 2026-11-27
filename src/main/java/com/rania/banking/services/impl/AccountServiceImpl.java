@@ -1,10 +1,10 @@
-package com.rania.banking.service.impl;
+package com.rania.banking.services.impl;
 
 import com.rania.banking.dto.AccountDto;
 import com.rania.banking.exceptions.OperationNonPermittedException;
 import com.rania.banking.models.Account;
 import com.rania.banking.repositories.AccountRepository;
-import com.rania.banking.service.AccountService;
+import com.rania.banking.services.AccountService;
 import com.rania.banking.validators.ObjectsValidator;
 import lombok.RequiredArgsConstructor;
 import org.iban4j.CountryCode;

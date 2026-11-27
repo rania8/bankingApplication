@@ -1,12 +1,11 @@
-package com.rania.banking.service.impl;
+package com.rania.banking.services.impl;
 
 import com.rania.banking.dto.*;
 import com.rania.banking.models.Account;
 import com.rania.banking.models.User;
-import com.rania.banking.repositories.RoleRepository;
 import com.rania.banking.repositories.UserRepository;
-import com.rania.banking.service.AccountService;
-import com.rania.banking.service.UserService;
+import com.rania.banking.services.AccountService;
+import com.rania.banking.services.UserService;
 import com.rania.banking.validators.ObjectsValidator;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;

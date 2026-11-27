@@ -1,8 +1,8 @@
-package com.rania.banking.service.impl;
+package com.rania.banking.services.impl;
 
 import com.rania.banking.dto.AddressDto;
 import com.rania.banking.repositories.AddressRepository;
-import com.rania.banking.service.AddressService;
+import com.rania.banking.services.AddressService;
 import com.rania.banking.validators.ObjectsValidator;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
