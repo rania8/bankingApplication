@@ -38,7 +38,7 @@ public class GlobelExceptionHandler {
     }
 
     //HttpStatus.NOT_ACCEPTABLE --> 406
-    @ExceptionHandler(EntityNotFoundException.class)
+    @ExceptionHandler(OperationNonPermittedException.class)
     public ResponseEntity<?> handelException(OperationNonPermittedException exception){
         ExceptionRepresentation representation = ExceptionRepresentation.builder()
                 .errorMessage(exception.getMessage())
