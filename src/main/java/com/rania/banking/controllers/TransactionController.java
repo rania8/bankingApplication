@@ -32,7 +32,7 @@ public class TransactionController {
         return ResponseEntity.ok(service.findById(accountId));
     }
 
-    @GetMapping("/{user-id}")
+    @GetMapping("/users/{user-id}")
     public ResponseEntity<List<TransactionDto>> findAllByUser(@PathVariable("user-id") Integer userId){
         return ResponseEntity.ok(service.findAllTransactionsByUserId(userId));
     }
