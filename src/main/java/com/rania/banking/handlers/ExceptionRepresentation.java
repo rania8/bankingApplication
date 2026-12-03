@@ -7,7 +7,7 @@ import lombok.Getter;
 
 import java.util.Set;
 
-//@Getter
+@Getter
 @AllArgsConstructor
 @Builder
 @JsonInclude(JsonInclude.Include.NON_EMPTY)
