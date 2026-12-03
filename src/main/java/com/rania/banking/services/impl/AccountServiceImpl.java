@@ -35,7 +35,7 @@ public class AccountServiceImpl implements AccountService {
         validator.validate(accountDto);
         //A user must have at most one bank account
         boolean userHasAlredyAnAccount = accountRepository.findByUserId(accountDto.getUser().getId()).isPresent();
-        if (userHasAlredyAnAccount) {
+        if (userHasAlredyAnAccount && accountDto.getUser().isActive()) {
             throw new OperationNonPermittedException(
                     "The selected user has already an active account",
                     "Create account",
