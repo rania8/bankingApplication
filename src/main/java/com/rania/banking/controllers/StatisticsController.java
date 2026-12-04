@@ -3,6 +3,7 @@ package com.rania.banking.controllers;
 import com.rania.banking.dto.TransactionSumDetails;
 import com.rania.banking.services.StatisticsService;
 import lombok.RequiredArgsConstructor;
+import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import java.math.BigDecimal;
@@ -17,8 +18,8 @@ public class StatisticsController {
 
     @GetMapping("/sum-by-date/{user-id}")
     public ResponseEntity<List<TransactionSumDetails>> findSumTractionsByDate(
-            @RequestParam("start-date") LocalDate startDate,
-            @RequestParam("end-date") LocalDate endDate,
+            @RequestParam("start-date") @DateTimeFormat(pattern = "yyyy-MM-dd") LocalDate startDate,
+            @RequestParam("end-date") @DateTimeFormat(pattern = "yyyy-MM-dd") LocalDate endDate,
             @PathVariable("user-id") Integer userId) {
         return ResponseEntity.ok(service.findSumTractionsByDate(startDate, endDate, userId));
     }
