@@ -14,7 +14,7 @@ import javax.persistence.EntityNotFoundException;
 @RestControllerAdvice
 public class GlobelExceptionHandler {
     //HttpStatus.BAD_REQUEST --> 400
-    @ExceptionHandler({ObjectValidationException.class,})
+    @ExceptionHandler(ObjectValidationException.class)
     public ResponseEntity<?> handleException(ObjectValidationException exception){
         ExceptionRepresentation representation = ExceptionRepresentation.builder()
                 .errorMessage("Object not valid exception has occurred")
