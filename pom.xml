@@ -88,6 +88,12 @@
             <artifactId>iban4j</artifactId>
             <version>3.2.14-RELEASE</version>
         </dependency>
+
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artifactId>jjwt</artifactId>
+            <version>0.9.1</version>
+        </dependency>
     </dependencies>
 
     <build>
