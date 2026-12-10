@@ -28,8 +28,8 @@ public class TransactionController {
     }
 
     @GetMapping("/{transaction-id}")
-    public ResponseEntity<TransactionDto> findById(@PathVariable("transaction-id") Integer accountId) {
-        return ResponseEntity.ok(service.findById(accountId));
+    public ResponseEntity<TransactionDto> findById(@PathVariable("transaction-id") Integer transactionId) {
+        return ResponseEntity.ok(service.findById(transactionId));
     }
 
     @GetMapping("/users/{user-id}")
